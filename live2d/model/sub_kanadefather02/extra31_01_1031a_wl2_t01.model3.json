@@ -1,0 +1,22 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "extra31_01_1031a_wl2_t01.moc3",
+		"Textures": [
+			"extra31_01_1031a_wl2_t01.2048/texture_00.png"
+		],
+		"Physics": "extra31_01_1031a_wl2_t01.physics3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		}
+	]
+}
