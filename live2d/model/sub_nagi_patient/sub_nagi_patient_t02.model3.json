@@ -1,0 +1,17 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "sub_nagi_patient_t02.moc3",
+		"Textures": [
+			"sub_nagi_patient_t02.2048/texture_00.png"
+		],
+		"Physics": "sub_nagi_patient_t02.physics3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		}
+	]
+}
