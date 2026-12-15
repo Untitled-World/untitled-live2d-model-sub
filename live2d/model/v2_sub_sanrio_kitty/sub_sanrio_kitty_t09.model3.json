@@ -1,0 +1,22 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "sub_sanrio_kitty_t09.moc3",
+		"Textures": [
+			"sub_sanrio_kitty_t09.2048/texture_00.png"
+		],
+		"Physics": "sub_sanrio_kitty_t09.physics3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		}
+	]
+}

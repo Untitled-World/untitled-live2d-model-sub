@@ -1,0 +1,22 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "sub_sanrio_kuromi_t10.moc3",
+		"Textures": [
+			"sub_sanrio_kuromi_t10.2048/texture_00.png"
+		],
+		"Physics": "sub_sanrio_kuromi_t10.physics3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		}
+	]
+}

@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-live2d-model-sub/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-live2d-model-sub/",
-  "status": "planned"
+  "status": "ready"
 }
